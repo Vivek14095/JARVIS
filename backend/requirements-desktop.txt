@@ -1,0 +1,5 @@
+vosk==0.3.45
+sounddevice>=0.5,<0.6
+pystray>=0.19,<0.20
+pillow>=12,<14
+psutil>=7,<8

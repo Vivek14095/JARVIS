@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+phone_reminders.sqlite3*
+phone_tools/
+desktop_runtime/

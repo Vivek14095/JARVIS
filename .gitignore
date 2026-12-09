@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3*
+*.db
+node_modules/
+dist/
+desktop_runtime/
+phone_tools/
+owner-voice.json
+*.log
